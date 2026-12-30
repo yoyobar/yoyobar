@@ -26,13 +26,13 @@
 
 <table width="100%">
   <tr>
-    <td align="center" width="33%" nowrap><sub>WEEKLY ACTIVE USERS</sub><h3>8,000+</h3><sub>주간&nbsp;활성&nbsp;사용자</sub></td>
+    <td align="center" width="33%" nowrap><sub>MONTHLY ACTIVE USERS</sub><h3>30,000+</h3><sub>월간&nbsp;활성&nbsp;사용자</sub></td>
     <td align="center" width="33%" nowrap><sub>OWNERSHIP</sub><h3>Solo&nbsp;Dev</h3><sub>기획&nbsp;·&nbsp;개발&nbsp;·&nbsp;운영</sub></td>
     <td align="center" width="33%" nowrap><sub>DELIVERY</sub><h3>End&nbsp;to&nbsp;End</h3><sub>전체&nbsp;총괄&nbsp;·&nbsp;개발</sub></td>
   </tr>
 </table>
 
-<sub>WAU 8,000+는 2026년 11월 기준 운영 지표이며, 실시간 연동 수치가 아닙니다.</sub>
+<sub>MAU 30,000+는 2026년 12월 기준 운영 지표이며, 실시간 연동 수치가 아닙니다.</sub>
 
 <br />
 
